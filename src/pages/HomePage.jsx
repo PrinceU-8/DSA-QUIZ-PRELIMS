@@ -9,6 +9,7 @@ import {
 } from '../data/hotelData';
 import RoomCard from '../components/RoomCard';
 import SectionHeader from '../components/SectionHeader';
+import ReviewsSection from '../components/ReviewsSection';
 
 function HomePage() {
   const [scrollY, setScrollY] = useState(0);
@@ -209,6 +210,7 @@ function HomePage() {
           </div>
         </div>
       </section>
+      <ReviewsSection />
     </div>
   );
 }
