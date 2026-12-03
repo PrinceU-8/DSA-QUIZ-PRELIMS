@@ -5,7 +5,7 @@ import landingSubPic2 from '../assets/images/landing-sub-pic-2.jpg';
 import landingSubPic3 from '../assets/images/landing-sub-pic-3.jpg';
 import landingSubPic4 from '../assets/images/landing-sub-pic-4.jpg';
 
-import standardSingleImg from '../assets/images/standard-single.png';
+import standardSingleImg from '../assets/images/standard-single.jpg';
 import standardDoubleImg from '../assets/images/standard-double.jpg';
 import deluxDoubleImg from '../assets/images/delux-double.jpg';
 import deluxTwinImg from '../assets/images/delux-twin.jpg';
@@ -83,8 +83,10 @@ export const hotelInfo = {
   },
   contactDetails: {
     address: '427 Antonio Flores corner L. Guerrero St, Ermita, Manila (near US Embassy)',
-    email: 'reservations@airohotelmanila.com',
-    phone: '+63 (02) 8521-4890',
+    phone: '09452596433',
+    freephone: '09452596433',
+    email: 'reservations.airohospitality@gmail.com',
+    website: 'https://airohotelmanila.com/',
     checkInTime: '2:00 PM',
     checkOutTime: '12:00 PM'
   }
@@ -231,3 +233,134 @@ export const hotelTeam = [
   }
 ];
 
+export const hotelReviews = [
+  {
+    reviewId: 'rev-01',
+    platform: 'TripAdvisor',
+    title: 'HOTEL WITH EXCELLENCE SERVICE, GOOD FOOD AND COFFEE 5/5',
+    excerpt:
+      'Stayed in this hotel because we joined funrun at Luneta. Ideally good location—5 mins walk to US EMBASSY, near Rizal Park, Intramuros, Dolomite Beach, and many more.',
+    fullText:
+      'Stayed in this hotel because we joined funrun at Luneta. Ideally good location—5 mins walk to US EMBASSY, near Rizal Park, Intramuros, Dolomite Beach, and many more. Room was clean and fresh. Booked with breakfast—baked bangus and crispy bagnet SO THE BEST. Staff were polite and quick to assist from check-in to check-out.',
+    rating: 5,
+    author: 'Bodie D.',
+    reviewDate: 'Sep 12, 2025'
+  },
+  {
+    reviewId: 'rev-02',
+    platform: 'Traveloka',
+    title: 'SUPER CONVENIENT FOR US EMBASSY & ROBINSONS MANILA',
+    excerpt:
+      'Everything we needed for our Manila appointment was just a short walk away. Air-conditioning was cold and the bathroom was spotless.',
+    fullText:
+      'Everything we needed for our Manila appointment was just a short walk away. Air-conditioning was cold and the bathroom was spotless. Wi-Fi worked smoothly for remote work and Pinoy Breakfast at Estoria was hearty and affordable.',
+    rating: 5,
+    author: 'Clarissa M.',
+    reviewDate: 'Oct 04, 2025'
+  },
+  {
+    reviewId: 'rev-03',
+    platform: 'Booking.com',
+    title: 'CLEAN BOUTIQUE ROOMS AND FRIENDLY FRONT DESK',
+    excerpt:
+      'Great value in Ermita. Quiet room despite being close to Roxas Boulevard and Mabini Street, with 24-hour reception.',
+    fullText:
+      'Great value in Ermita. Quiet room despite being close to Roxas Boulevard and Mabini Street, with 24-hour reception. Used promo code ILOVEAIRO and got a wonderful rate for our weekend city stay.',
+    rating: 5,
+    author: 'Marcus V.',
+    reviewDate: 'Nov 18, 2025'
+  },
+  {
+    reviewId: 'rev-04',
+    platform: 'Hotels.com',
+    title: 'GO-TO HOTEL NEAR PGH AND MANILA DOCTORS',
+    excerpt:
+      'Very accessible to ManilaMed, MaDocs, and PGH. Rooms are well-kept, bright, and equipped with reliable hot shower and desk space.',
+    fullText:
+      'Very accessible to ManilaMed, MaDocs, and PGH. Rooms are well-kept, bright, and equipped with reliable hot shower and desk space. The staff even helped arrange early morning transport for our hospital check-up.',
+    rating: 5,
+    author: 'Dr. Ramon T.',
+    reviewDate: 'Jan 09, 2026'
+  },
+  {
+    reviewId: 'rev-05',
+    platform: 'Expedia',
+    title: 'COMFORTABLE STAY FOR MARITIME TRAINING CREW',
+    excerpt:
+      'Ideal location for seafarers reporting to Ermita and Malate maritime agencies. Clean linens, fast elevator, and great Filipino breakfast.',
+    fullText:
+      'Ideal location for seafarers reporting to Ermita and Malate maritime agencies. Clean linens, fast elevator, and great Filipino breakfast over at Estoria Manila. Will definitely book again on my next crew rotation.',
+    rating: 5,
+    author: 'Capt. Noel G.',
+    reviewDate: 'Feb 14, 2026'
+  },
+  {
+    reviewId: 'rev-06',
+    platform: 'Agoda',
+    title: 'GREAT BOUTIQUE FIND IN THE HEART OF MANILA',
+    excerpt:
+      'Modern interiors, clean comfort rooms, and walking distance to Luneta Park and Manila Bay sunset views.',
+    fullText:
+      'Modern interiors, clean comfort rooms, and walking distance to Luneta Park and Manila Bay sunset views. Check-in took less than five minutes and the Deluxe Twin gave us plenty of room for luggage.',
+    rating: 5,
+    author: 'Angela S.',
+    reviewDate: 'Feb 27, 2026'
+  }
+];
+
+export const hotelFacilities = [
+  {
+    facilityId: 'fac-reception',
+    title: '24/7 Front Desk & Concierge',
+    badge: 'Guest Services',
+    description:
+      'Round-the-clock reception assisting with express check-in/check-out, promo code redemptions (ILOVEAIRO), luggage storage, and local Ermita/Malate transport arrangements.',
+    highlights: ['24-Hour Staffing', 'Luggage Assistance', 'Taxi & Grab Pickup Support'],
+    imageSrc: landingSubPic1
+  },
+  {
+    facilityId: 'fac-estoria',
+    title: 'Pinoy Breakfast by Estoria Manila',
+    badge: 'Sister Property Dining',
+    description:
+      'Authentic Filipino breakfast bowls, plated classics, and private event spaces served fresh at Estoria Restaurant and Events Place inside Anex Hotel (brother hotel of Airo).',
+    highlights: ['Hearty Filipino Breakfast', 'Events & Group Dining', 'Steps from Main Building'],
+    imageSrc: estoriaImg1
+  },
+  {
+    facilityId: 'fac-elevator',
+    title: 'Modern Elevator & Secure Hallways',
+    badge: 'Building Access',
+    description:
+      'Clean, well-lit corridors with convenient passenger elevator access to all guest room floors for families, medical visitors, and seafarers with heavy luggage.',
+    highlights: ['Passenger Elevator', 'Well-Lit Corridors', '24/7 CCTV Security'],
+    imageSrc: landingSubPic2
+  },
+  {
+    facilityId: 'fac-rooms-comfort',
+    title: 'Air-Conditioned Rooms & Spotless Baths',
+    badge: 'In-Room Comfort',
+    description:
+      'Every guest room features split-type or window air-conditioning, fresh linens, flat-screen television, work desk areas, and sanitized private en-suite bathrooms.',
+    highlights: ['Individual Air-Conditioning', 'Private En-Suite Bathroom', 'Fresh Towels & Toiletries'],
+    imageSrc: deluxDoubleImg
+  },
+  {
+    facilityId: 'fac-wifi',
+    title: 'Complimentary High-Speed Wi-Fi',
+    badge: 'Connectivity',
+    description:
+      'Reliable wireless internet access across guest rooms and lobby areas—built for maritime crew documentation, embassy appointment prep, and remote work.',
+    highlights: ['Free Guest Wi-Fi', 'In-Room Work Desks', 'Lobby Coverage'],
+    imageSrc: deluxTwinImg
+  },
+  {
+    facilityId: 'fac-location',
+    title: 'Prime Ermita & Roxas Blvd Access',
+    badge: 'Strategic Hub',
+    description:
+      'Situated at 427 Antonio Flores cor. L. Guerrero St.—walking distance to the U.S. Embassy, Dolomite Beach, Robinsons Manila, PGH, MaDocs, ManilaMed, and maritime agencies.',
+    highlights: ['Near U.S. Embassy & Luneta', 'Close to PGH, MaDocs & ManilaMed', 'Maritime Agency Hub'],
+    imageSrc: galImg3
+  }
+];

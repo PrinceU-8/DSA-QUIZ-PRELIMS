@@ -1,9 +1,13 @@
+import { Link } from 'react-router-dom';
 import { hotelInfo, hotelTeam, nearbyLandmarks } from '../data/hotelData';
 import SectionHeader from '../components/SectionHeader';
 
 function AboutPage() {
+  const { contactDetails } = hotelInfo;
+
   return (
     <div>
+      {/* 1. Who We Are & What We Do */}
       <section className="py-5 bg-white">
         <div className="container-fluid px-3 px-lg-5">
           <SectionHeader
@@ -28,6 +32,7 @@ function AboutPage() {
         </div>
       </section>
 
+      {/* 2. Nearby Landmarks Grid with Photos */}
       <section className="py-5 bg-light border-top border-bottom">
         <div className="container-fluid px-3 px-lg-5">
           <SectionHeader
@@ -59,7 +64,8 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="py-5 bg-white">
+      {/* 3. Leadership & Team */}
+      <section className="py-5 bg-white border-bottom">
         <div className="container-fluid px-3 px-lg-5">
           <SectionHeader
             eyebrow="Our People"
@@ -86,6 +92,64 @@ function AboutPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Direct Contact & Location Details */}
+      <section className="py-5 bg-light">
+        <div className="container-fluid px-3 px-lg-5">
+          <SectionHeader
+            eyebrow="Get In Touch"
+            title="Contact"
+            subtitle="Reach our front desk directly for room reservations, maritime corporate bookings, or Estoria inquiries."
+          />
+
+          <div className="mx-auto bg-white p-4 p-md-5 rounded shadow-sm border text-center" style={{ maxWidth: '720px' }}>
+            <p className="fw-bold text-dark fs-6 mb-3">
+              {contactDetails.address}
+            </p>
+
+            <div className="d-flex flex-column gap-2 text-muted mb-4">
+              <div>
+                <span className="fw-semibold text-dark">Phone: </span>
+                <a href={`tel:${contactDetails.phone}`} className="text-decoration-none text-danger fw-semibold">
+                  {contactDetails.phone}
+                </a>
+              </div>
+              <div>
+                <span className="fw-semibold text-dark">Freephone: </span>
+                <a href={`tel:${contactDetails.freephone}`} className="text-decoration-none text-danger fw-semibold">
+                  {contactDetails.freephone}
+                </a>
+              </div>
+              <div>
+                <span className="fw-semibold text-dark">Email: </span>
+                <a href={`mailto:${contactDetails.email}`} className="text-decoration-none text-danger fw-semibold">
+                  {contactDetails.email}
+                </a>
+              </div>
+              <div>
+                <span className="fw-semibold text-dark">Website: </span>
+                <a
+                  href={contactDetails.website}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-decoration-none text-danger fw-semibold"
+                >
+                  {contactDetails.website}
+                </a>
+              </div>
+            </div>
+
+            <div className="d-flex flex-wrap justify-content-center gap-3 pt-2 border-top">
+              <span className="small text-muted align-self-center">
+                Check-In: <strong>{contactDetails.checkInTime}</strong> &bull; Check-Out: <strong>{contactDetails.checkOutTime}</strong>
+              </span>
+              <Link to="/contact" className="btn btn-danger px-4 py-2 fw-bold text-uppercase">
+                Send Booking Inquiry
+              </Link>
+            </div>
           </div>
         </div>
       </section>
